@@ -15,7 +15,7 @@ An application for video game players!
 ***
 
 ### User Stories
-
+[User Story](https://github.com/ggard214/Gwimer/wiki/User-Story)
 ***
 
 ### Live Link
