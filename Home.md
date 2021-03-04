@@ -6,7 +6,7 @@ An application for video game players!
 ***
 
 ### Database Schema
-[https://github.com/ggard214/Gwimer/wiki/Database-Schema](Database Schema)
+[Database Schema](https://github.com/ggard214/gwimer/wiki/Database-Schema)
 
 ***
 
