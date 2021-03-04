@@ -11,7 +11,7 @@ An application for video game players!
 ***
 
 ### MVPs
-
+[MVP List](https://github.com/ggard214/gwimer/wiki/MVP)
 ***
 
 ### User Stories
