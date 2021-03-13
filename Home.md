@@ -1,6 +1,6 @@
 Welcome to the Gwimer wiki!
 
-Gwimer is an application for video game players!
+Gwimer is an application for video game players to interact and see walkthroughs of their favorite video games.
 
 
 ***
